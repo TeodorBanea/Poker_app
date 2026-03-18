@@ -1,0 +1,17 @@
+# Poker Advisor Configuration
+
+hotkey: "f8"
+model: "claude-haiku-4-5-20251001"
+window_title: "poker"
+
+overlay:
+  width: 340
+  height: 220
+  x: 50
+  y: 50
+  alpha: 0.85
+  auto_hide_seconds: 15
+
+inference:
+  temperature: 0.3
+  num_predict: 300

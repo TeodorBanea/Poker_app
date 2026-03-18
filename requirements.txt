@@ -1,0 +1,6 @@
+mss
+keyboard
+anthropic
+pywin32
+pyyaml
+Pillow
